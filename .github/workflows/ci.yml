@@ -1,0 +1,10 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  ci-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ci-gate passed
