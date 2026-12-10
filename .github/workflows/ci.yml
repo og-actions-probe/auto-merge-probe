@@ -7,4 +7,4 @@ jobs:
   ci-gate:
     runs-on: ubuntu-latest
     steps:
-      - run: echo ci-gate passed
+      - run: sleep 15 && echo "ci-gate passed"
